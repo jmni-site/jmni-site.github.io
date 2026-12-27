@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權條款 Privacy Policy — Jmni 集米 / Jmni Tools</title>
+  <meta name="description" content="Jmni 集米與 Jmni Tools｜集米小工具隱私權保護政策。" />
+  <style>
+
+    :root {
+      --bg: #F7F8FC;
+      --surface: #FFFFFF;
+      --surface-secondary: #F0F3FC;
+      --elevated: #FFFFFF;
+      --text-primary: #17244A;
+      --text-secondary: #626E8D;
+      --text-tertiary: #929BB3;
+      --separator: #E3E8F3;
+      --primary: #293D80;
+      --secondary: #91A9E8;
+      --highlight: #DCE5FF;
+      --accent: #A6A8D9;
+      --glass-bg: rgba(255, 255, 255, 0.72);
+      --glass-border: rgba(227, 232, 243, 0.85);
+      --brand-gradient: linear-gradient(135deg, #293D80 0%, #91A9E8 58%, #A6A8D9 100%);
+      --card-shadow: 0 4px 20px rgba(23, 36, 74, 0.04);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #101728;
+      --surface: #19233D;
+      --surface-secondary: #222E4D;
+      --elevated: #2B385A;
+      --text-primary: #F3F5FC;
+      --text-secondary: #87C2DF;
+      --text-tertiary: #8996B8;
+      --separator: #354261;
+      --primary: #91A9E8;
+      --secondary: #AFC0F2;
+      --highlight: #293D80;
+      --accent: #A6A8D9;
+      --glass-bg: rgba(25, 35, 61, 0.72);
+      --glass-border: rgba(53, 66, 97, 0.75);
+      --card-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Logo dark/light swap */
+    .logo-dark { display: none; }
+    .logo-light { display: block; }
+    [data-theme="dark"] .logo-dark { display: block; }
+    [data-theme="dark"] .logo-light { display: none; }
+
+    /* Language visibility */
+    body[data-lang="zh"] .lang-en { display: none !important; }
+    body[data-lang="en"] .lang-zh { display: none !important; }
+
+    /* Sticky Liquid Glass Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-primary);
+      font-weight: 650;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .brand-link:hover { text-decoration: none; opacity: 0.9; }
+    .nav-logo-wrap {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .nav-logo-wrap .logo-svg { width: 100%; height: 100%; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-right: 6px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--text-secondary); }
+    .nav-links a:hover { color: var(--text-primary); text-decoration: none; }
+
+    .pill-btn {
+      appearance: none;
+      border: 1px solid var(--separator);
+      background: var(--surface);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .pill-btn:hover {
+      border-color: var(--primary);
+      background: var(--surface-secondary);
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--separator);
+      margin-top: 64px;
+      padding: 32px 24px 48px;
+      text-align: center;
+      color: var(--text-tertiary);
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 12px;
+    }
+    .footer-links a { color: var(--text-secondary); }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .container { padding: 32px 18px 64px; }
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+    .back-link:hover { color: var(--primary); text-decoration: none; }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--separator);
+      border-radius: var(--radius-xl);
+      padding: 40px 36px;
+      box-shadow: var(--card-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .doc-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--brand-gradient);
+    }
+    .doc-header {
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--separator);
+    }
+    .doc-header h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .doc-meta {
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+
+    .policy-section {
+      margin-bottom: 28px;
+    }
+    .policy-section:last-child { margin-bottom: 0; }
+    .policy-section h2 {
+      font-size: 18px;
+      font-weight: 650;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+    .policy-section p, .policy-section li {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .policy-section ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+    .source-note {
+      margin-top: 28px;
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface-secondary);
+      border: 1px solid var(--separator);
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 640px) {
+      .doc-card { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body data-lang="zh">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <span class="nav-logo-wrap">
+          <svg class="logo-svg logo-light" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <path id="right-omni-loop" d="M 755.0 684.3 Q 741.0 687.4, 733.5 688.0 Q 726.0 688.5, 709.5 688.0 Q 693.0 687.4, 672.5 682.3 Q 652.0 677.2, 634.5 668.7 Q 617.0 660.2, 585.5 639.2 Q 554.0 618.2, 549.6 613.0 L 549.6 613.0 L 574.1 581.5 Q 598.6 550.0, 603.0 546.7 L 603.0 546.7 L 630.0 563.9 Q 657.0 581.2, 668.5 586.7 Q 680.0 592.2, 688.5 594.8 Q 697.0 597.4, 704.0 598.4 Q 711.0 599.5, 720.5 598.9 Q 730.0 598.4, 739.5 595.8 Q 749.0 593.2, 758.1 588.6 Q 767.3 584.0, 773.9 578.5 Q 780.5 573.0, 786.3 566.5 Q 792.2 560.0, 797.7 549.0 Q 803.2 538.0, 805.8 527.0 Q 808.4 516.0, 807.9 504.0 Q 807.4 492.0, 804.8 483.0 Q 802.2 474.0, 798.7 466.5 Q 795.2 459.0, 788.1 450.3 Q 781.0 441.5, 775.0 436.5 Q 769.0 431.5, 763.5 428.2 Q 758.0 424.9, 743.5 420.2 Q 729.0 415.6, 718.5 415.1 Q 708.0 414.6, 692.5 418.7 Q 677.0 422.8, 669.5 426.8 Q 662.0 430.8, 653.0 438.4 Q 644.0 446.0, 630.3 462.0 Q 616.6 478.0, 598.5 501.5 Q 580.4 525.0, 577.0 527.4 L 577.0 527.4 L 567.5 524.3 Q 558.0 521.1, 553.0 517.8 Q 548.0 514.4, 544.5 511.0 Q 541.0 507.5, 536.4 500.7 Q 531.9 494.0, 528.7 483.5 Q 525.6 473.0, 526.6 463.5 Q 527.6 454.0, 530.7 445.5 Q 533.8 437.0, 551.2 415.0 Q 568.6 393.0, 578.8 382.3 Q 589.0 371.6, 604.0 360.7 Q 619.0 349.8, 630.5 344.0 Q 642.0 338.3, 650.5 335.1 Q 659.0 331.8, 673.0 328.7 Q 687.0 325.6, 694.5 324.6 Q 702.0 323.7, 713.5 323.6 Q 725.0 323.5, 744.5 326.6 Q 764.0 329.6, 779.0 335.2 Q 794.0 340.7, 808.6 349.4 Q 823.3 358.0, 830.1 363.3 Q 837.0 368.6, 845.0 376.5 Q 853.0 384.5, 862.6 397.3 Q 872.2 410.0, 880.7 427.5 Q 889.2 445.0, 892.2 455.0 Q 895.2 465.0, 896.8 474.0 Q 898.4 483.0, 898.9 501.5 Q 899.5 520.0, 896.3 537.5 Q 893.2 555.0, 889.2 566.5 Q 885.2 578.0, 881.7 585.0 Q 878.3 592.0, 870.1 604.6 Q 862.0 617.3, 855.5 624.9 Q 849.0 632.5, 841.5 639.5 Q 834.0 646.4, 818.5 656.8 Q 803.0 667.1, 786.0 674.2 Q 769.0 681.2, 755.0 684.3 Z" fill="#91A9E8" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path id="overlap-lavender-accent" d="M 487.0 643.5 L 489.2 634.2 Q 491.4 625.0, 491.4 616.5 Q 491.5 608.0, 488.6 597.5 Q 485.7 587.0, 482.5 581.0 Q 479.2 575.0, 474.6 569.8 Q 470.0 564.6, 465.5 561.2 Q 461.0 557.8, 443.8 550.0 L 443.8 550.0 L 531.0 439.5 L 531.2 441.2 Q 531.4 443.0, 528.5 454.0 Q 525.6 465.0, 525.6 468.5 Q 525.5 472.0, 526.7 477.5 Q 527.8 483.0, 530.8 490.5 Q 533.9 498.0, 541.4 506.6 Q 549.0 515.2, 553.5 518.2 Q 558.0 521.1, 577.9 529.0 L 577.9 529.0 Z" fill="#A6A8D9" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path id="left-j-anchor" d="M 384.0 575.9 L 383.8 460.9 Q 383.5 346.0, 385.2 336.0 Q 386.8 326.0, 392.8 313.0 Q 398.8 300.0, 402.9 294.8 Q 407.0 289.5, 413.4 283.8 Q 419.7 278.0, 426.9 273.6 Q 434.0 269.3, 439.5 267.1 Q 445.0 264.8, 454.5 262.7 Q 464.0 260.6, 478.0 260.7 L 478.0 260.7 L 478.7 262.3 Q 479.5 264.0, 479.3 361.0 Q 479.1 458.0, 434.3 514.5 Q 389.4 571.0, 384.0 575.9 Z M 325.5 763.3 Q 310.0 765.5, 293.0 764.4 Q 276.0 763.4, 258.0 758.8 Q 240.0 754.2, 226.0 747.7 Q 212.0 741.2, 198.0 731.3 Q 184.0 721.4, 171.0 707.4 Q 158.0 693.3, 148.4 677.1 Q 138.7 661.0, 133.8 647.5 Q 128.8 634.0, 125.7 615.5 Q 122.5 597.0, 122.5 586.5 Q 122.5 576.0, 123.6 567.0 Q 124.6 558.0, 128.7 542.0 Q 132.8 526.0, 140.8 509.5 Q 148.8 493.0, 159.2 479.0 Q 169.6 465.0, 184.8 451.9 Q 200.0 438.8, 215.0 430.5 Q 230.0 422.3, 246.0 417.0 Q 262.0 411.8, 277.0 409.7 Q 292.0 407.5, 301.0 407.5 Q 310.0 407.5, 319.0 408.6 Q 328.0 409.6, 339.5 412.2 Q 351.0 414.8, 359.0 418.2 L 359.0 418.2 L 359.4 514.0 L 358.2 514.6 Q 357.0 515.2, 339.5 508.9 Q 322.0 502.6, 315.5 501.5 Q 309.0 500.5, 301.0 500.6 Q 293.0 500.6, 285.0 502.2 Q 277.0 503.8, 269.3 506.9 Q 261.5 510.0, 254.3 514.8 Q 247.0 519.6, 241.5 525.0 Q 236.0 530.5, 230.0 539.5 Q 224.0 548.5, 220.9 556.8 Q 217.8 565.0, 216.7 571.0 Q 215.6 577.0, 215.6 586.0 Q 215.5 595.0, 218.8 607.2 Q 222.0 619.4, 224.9 625.2 Q 227.8 631.0, 233.2 638.0 Q 238.5 645.0, 244.1 650.0 Q 249.7 655.0, 255.4 658.6 Q 261.0 662.2, 272.0 666.3 Q 283.0 670.4, 289.0 671.4 Q 295.0 672.4, 301.5 672.4 Q 308.0 672.4, 321.2 669.2 Q 334.4 666.0, 341.2 662.6 Q 348.0 659.2, 353.6 655.1 Q 359.3 651.0, 367.6 642.7 Q 376.0 634.5, 443.0 551.6 L 443.0 551.6 L 447.5 552.7 Q 452.0 553.8, 456.0 555.8 Q 460.0 557.8, 468.2 564.9 Q 476.4 572.0, 479.8 577.0 Q 483.2 582.0, 485.7 588.0 Q 488.2 594.0, 489.8 602.5 Q 491.5 611.0, 490.5 622.0 Q 489.4 633.0, 486.8 640.0 Q 484.2 647.0, 465.3 671.5 Q 446.4 696.0, 436.2 706.7 Q 426.0 717.4, 412.0 727.8 Q 398.0 738.2, 386.5 744.2 Q 375.0 750.2, 358.0 755.7 Q 341.0 761.2, 325.5 763.3 Z" fill="#293D80" fill-rule="evenodd" clip-rule="evenodd"/>
+</svg>
+          <svg class="logo-svg logo-dark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <path id="right-omni-loop" d="M 755.0 684.3 Q 741.0 687.4, 733.5 688.0 Q 726.0 688.5, 709.5 688.0 Q 693.0 687.4, 672.5 682.3 Q 652.0 677.2, 634.5 668.7 Q 617.0 660.2, 585.5 639.2 Q 554.0 618.2, 549.6 613.0 L 549.6 613.0 L 574.1 581.5 Q 598.6 550.0, 603.0 546.7 L 603.0 546.7 L 630.0 563.9 Q 657.0 581.2, 668.5 586.7 Q 680.0 592.2, 688.5 594.8 Q 697.0 597.4, 704.0 598.4 Q 711.0 599.5, 720.5 598.9 Q 730.0 598.4, 739.5 595.8 Q 749.0 593.2, 758.1 588.6 Q 767.3 584.0, 773.9 578.5 Q 780.5 573.0, 786.3 566.5 Q 792.2 560.0, 797.7 549.0 Q 803.2 538.0, 805.8 527.0 Q 808.4 516.0, 807.9 504.0 Q 807.4 492.0, 804.8 483.0 Q 802.2 474.0, 798.7 466.5 Q 795.2 459.0, 788.1 450.3 Q 781.0 441.5, 775.0 436.5 Q 769.0 431.5, 763.5 428.2 Q 758.0 424.9, 743.5 420.2 Q 729.0 415.6, 718.5 415.1 Q 708.0 414.6, 692.5 418.7 Q 677.0 422.8, 669.5 426.8 Q 662.0 430.8, 653.0 438.4 Q 644.0 446.0, 630.3 462.0 Q 616.6 478.0, 598.5 501.5 Q 580.4 525.0, 577.0 527.4 L 577.0 527.4 L 567.5 524.3 Q 558.0 521.1, 553.0 517.8 Q 548.0 514.4, 544.5 511.0 Q 541.0 507.5, 536.4 500.7 Q 531.9 494.0, 528.7 483.5 Q 525.6 473.0, 526.6 463.5 Q 527.6 454.0, 530.7 445.5 Q 533.8 437.0, 551.2 415.0 Q 568.6 393.0, 578.8 382.3 Q 589.0 371.6, 604.0 360.7 Q 619.0 349.8, 630.5 344.0 Q 642.0 338.3, 650.5 335.1 Q 659.0 331.8, 673.0 328.7 Q 687.0 325.6, 694.5 324.6 Q 702.0 323.7, 713.5 323.6 Q 725.0 323.5, 744.5 326.6 Q 764.0 329.6, 779.0 335.2 Q 794.0 340.7, 808.6 349.4 Q 823.3 358.0, 830.1 363.3 Q 837.0 368.6, 845.0 376.5 Q 853.0 384.5, 862.6 397.3 Q 872.2 410.0, 880.7 427.5 Q 889.2 445.0, 892.2 455.0 Q 895.2 465.0, 896.8 474.0 Q 898.4 483.0, 898.9 501.5 Q 899.5 520.0, 896.3 537.5 Q 893.2 555.0, 889.2 566.5 Q 885.2 578.0, 881.7 585.0 Q 878.3 592.0, 870.1 604.6 Q 862.0 617.3, 855.5 624.9 Q 849.0 632.5, 841.5 639.5 Q 834.0 646.4, 818.5 656.8 Q 803.0 667.1, 786.0 674.2 Q 769.0 681.2, 755.0 684.3 Z" fill="#DCE5FF" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path id="overlap-lavender-accent" d="M 487.0 643.5 L 489.2 634.2 Q 491.4 625.0, 491.4 616.5 Q 491.5 608.0, 488.6 597.5 Q 485.7 587.0, 482.5 581.0 Q 479.2 575.0, 474.6 569.8 Q 470.0 564.6, 465.5 561.2 Q 461.0 557.8, 443.8 550.0 L 443.8 550.0 L 531.0 439.5 L 531.2 441.2 Q 531.4 443.0, 528.5 454.0 Q 525.6 465.0, 525.6 468.5 Q 525.5 472.0, 526.7 477.5 Q 527.8 483.0, 530.8 490.5 Q 533.9 498.0, 541.4 506.6 Q 549.0 515.2, 553.5 518.2 Q 558.0 521.1, 577.9 529.0 L 577.9 529.0 Z" fill="#A6A8D9" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path id="left-j-anchor" d="M 384.0 575.9 L 383.8 460.9 Q 383.5 346.0, 385.2 336.0 Q 386.8 326.0, 392.8 313.0 Q 398.8 300.0, 402.9 294.8 Q 407.0 289.5, 413.4 283.8 Q 419.7 278.0, 426.9 273.6 Q 434.0 269.3, 439.5 267.1 Q 445.0 264.8, 454.5 262.7 Q 464.0 260.6, 478.0 260.7 L 478.0 260.7 L 478.7 262.3 Q 479.5 264.0, 479.3 361.0 Q 479.1 458.0, 434.3 514.5 Q 389.4 571.0, 384.0 575.9 Z M 325.5 763.3 Q 310.0 765.5, 293.0 764.4 Q 276.0 763.4, 258.0 758.8 Q 240.0 754.2, 226.0 747.7 Q 212.0 741.2, 198.0 731.3 Q 184.0 721.4, 171.0 707.4 Q 158.0 693.3, 148.4 677.1 Q 138.7 661.0, 133.8 647.5 Q 128.8 634.0, 125.7 615.5 Q 122.5 597.0, 122.5 586.5 Q 122.5 576.0, 123.6 567.0 Q 124.6 558.0, 128.7 542.0 Q 132.8 526.0, 140.8 509.5 Q 148.8 493.0, 159.2 479.0 Q 169.6 465.0, 184.8 451.9 Q 200.0 438.8, 215.0 430.5 Q 230.0 422.3, 246.0 417.0 Q 262.0 411.8, 277.0 409.7 Q 292.0 407.5, 301.0 407.5 Q 310.0 407.5, 319.0 408.6 Q 328.0 409.6, 339.5 412.2 Q 351.0 414.8, 359.0 418.2 L 359.0 418.2 L 359.4 514.0 L 358.2 514.6 Q 357.0 515.2, 339.5 508.9 Q 322.0 502.6, 315.5 501.5 Q 309.0 500.5, 301.0 500.6 Q 293.0 500.6, 285.0 502.2 Q 277.0 503.8, 269.3 506.9 Q 261.5 510.0, 254.3 514.8 Q 247.0 519.6, 241.5 525.0 Q 236.0 530.5, 230.0 539.5 Q 224.0 548.5, 220.9 556.8 Q 217.8 565.0, 216.7 571.0 Q 215.6 577.0, 215.6 586.0 Q 215.5 595.0, 218.8 607.2 Q 222.0 619.4, 224.9 625.2 Q 227.8 631.0, 233.2 638.0 Q 238.5 645.0, 244.1 650.0 Q 249.7 655.0, 255.4 658.6 Q 261.0 662.2, 272.0 666.3 Q 283.0 670.4, 289.0 671.4 Q 295.0 672.4, 301.5 672.4 Q 308.0 672.4, 321.2 669.2 Q 334.4 666.0, 341.2 662.6 Q 348.0 659.2, 353.6 655.1 Q 359.3 651.0, 367.6 642.7 Q 376.0 634.5, 443.0 551.6 L 443.0 551.6 L 447.5 552.7 Q 452.0 553.8, 456.0 555.8 Q 460.0 557.8, 468.2 564.9 Q 476.4 572.0, 479.8 577.0 Q 483.2 582.0, 485.7 588.0 Q 488.2 594.0, 489.8 602.5 Q 491.5 611.0, 490.5 622.0 Q 489.4 633.0, 486.8 640.0 Q 484.2 647.0, 465.3 671.5 Q 446.4 696.0, 436.2 706.7 Q 426.0 717.4, 412.0 727.8 Q 398.0 738.2, 386.5 744.2 Q 375.0 750.2, 358.0 755.7 Q 341.0 761.2, 325.5 763.3 Z" fill="#91A9E8" fill-rule="evenodd" clip-rule="evenodd"/>
+</svg>
+        </span>
+        <span>Jmni <span class="lang-zh">集米</span></span>
+      </a>
+      <div class="nav-actions">
+        <nav class="nav-links">
+          <a href="index.html"><span class="lang-zh">支援首頁</span><span class="lang-en">Support</span></a>
+          <a href="privacy.html"><span class="lang-zh">隱私權條款</span><span class="lang-en">Privacy</span></a>
+        </nav>
+        <button id="langToggle" class="pill-btn" type="button" aria-label="Switch Language">EN</button>
+        <button id="themeToggle" class="pill-btn" type="button" aria-label="Toggle Theme">🌙 Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="index.html">
+      <span>←</span>
+      <span class="lang-zh">返回支援首頁</span>
+      <span class="lang-en">Back to Support</span>
+    </a>
+
+    <article class="doc-card">
+      <header class="doc-header">
+        <h1>
+          <span class="lang-zh">隱私權保護政策</span>
+          <span class="lang-en">Privacy Policy</span>
+        </h1>
+        <p class="doc-meta">
+          <span class="lang-zh">適用產品：Jmni Tools｜集米小工具（原 MyWidget 我的小工具）及 Jmni 集米系列應用程式・最後更新：2026 年 12 月</span>
+          <span class="lang-en">Applies to: Jmni Tools (formerly MyWidget) and Jmni Ecosystem Apps · Last Updated: December 2026</span>
+        </p>
+      </header>
+
+      <!-- ZH CONTENT -->
+      <div class="lang-zh">
+        <section class="policy-section">
+          <h2>1. 總則與隱私承諾</h2>
+          <p>歡迎使用由獨立開發者 Jim 製作的 <strong>Jmni Tools｜集米小工具</strong>（以下簡稱「本應用程式」）。我們非常重視您的個人隱私，並致力於以透明、克制的方式保護您的資料。本隱私權政策說明本應用程式如何處理您的資訊。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. 資料收集與儲存方式</h2>
+          <p>本應用程式以「本地優先（Local-First）」為核心設計原則：</p>
+          <ul>
+            <li><strong>個人紀錄資料：</strong>您在本應用程式中輸入的書本閱讀進度、機車保養紀錄、偏好設定與小工具配置，均儲存於您的 iOS 裝置本機（及系統 App Group 容器供桌面 Widget 讀取）。</li>
+            <li><strong>無需註冊帳號：</strong>本應用程式不要求建立帳號，也不會主動收集您的姓名、電話、身分證字號或精確定位等個人識別資訊（PII）。</li>
+            <li><strong>不販售個人資料：</strong>我們絕不向任何第三方販售、出租或交換您的個人資料。</li>
+          </ul>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. 裝置權限與 iOS Widget 運作</h2>
+          <p>本應用程式僅在提供您主動啟用的功能時存取必要的系統資源（例如本地通知提醒或桌面 Widget 資料共享）。您隨時可以在 iPhone 的「設定」中撤回或調整相關權限。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. 第三方服務與外部連結</h2>
+          <p>若本應用程式透過 Apple App Store 進行發佈、或您選擇使用 Apple 系統內建服務（如 iCloud 備份或 Apple 匿名當機診斷回報），該等資料將依 Apple 官方隱私權政策處理。本支援頁面可能包含外部網站連結（如 GitHub），請留意各外部網站之獨立隱私規範。</p>
+          <!-- 若你的 App 有整合 Google AdMob、Firebase Analytics 等第三方 SDK，請在此補充說明 -->
+        </section>
+
+        <section class="policy-section">
+          <h2>5. 兒童隱私保護</h2>
+          <p>本應用程式不會刻意收集未滿 13 歲（或當地法定年齡）兒童的個人資訊。若您發現兒童在未經監護人同意下提供了任何資料，請與我們聯繫，我們將立即協助處理。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. 隱私權政策之修訂</h2>
+          <p>我們可能會隨功能更新或法規需求不定期修訂本條款，修訂後的內容將直接公佈於本頁面並更新頂部日期。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. 聯絡我們</h2>
+          <p>如您對本隱私權政策或資料保護有任何疑問，歡迎透過電子郵件與開發者聯繫：<a href="mailto:jjim4963tw@gmail.com">jjim4963tw@gmail.com</a>。</p>
+        </section>
+      </div>
+
+      <!-- EN CONTENT -->
+      <div class="lang-en">
+        <section class="policy-section">
+          <h2>1. Overview &amp; Commitment</h2>
+          <p>Welcome to <strong>Jmni Tools</strong> (formerly MyWidget), developed by independent developer Jim. We deeply respect your privacy and are committed to handling your data transparently and responsibly. This Privacy Policy explains how information is managed when you use the app.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. Data Collection &amp; Storage</h2>
+          <p>Jmni Tools is built with a local-first approach:</p>
+          <ul>
+            <li><strong>User Records:</strong> Your book reading progress, scooter maintenance logs, preferences, and widget configurations are stored locally on your iOS device (and shared via Apple App Groups solely for rendering your Home Screen widgets).</li>
+            <li><strong>No Account Required:</strong> The app does not require account registration and does not collect personally identifiable information (PII) such as your name, phone number, or precise location.</li>
+            <li><strong>No Data Selling:</strong> We never sell, rent, or trade your personal data to third parties.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. Device Permissions &amp; Widgets</h2>
+          <p>The app only accesses system capabilities necessary for features you explicitly use (such as local reminders or Home Screen widgets). You may adjust or revoke permissions at any time in your iPhone Settings.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. Third-Party Services &amp; External Links</h2>
+          <p>App distribution, optional iCloud device backups, and anonymized crash diagnostics provided through Apple are governed by Apple's Privacy Policy. Our support website may contain links to external sites (such as GitHub), which operate under their own privacy policies.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. Children's Privacy</h2>
+          <p>We do not knowingly collect personal information from children under 13 (or the applicable age of consent in your jurisdiction). If you believe a child has provided personal data, please contact us so we can address it promptly.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. Changes to This Policy</h2>
+          <p>We may update this Privacy Policy periodically as the app evolves. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:jjim4963tw@gmail.com">jjim4963tw@gmail.com</a>.</p>
+        </section>
+      </div>
+
+      <div class="source-note">
+        <span class="lang-zh">📄 歷史版本與 GitHub 原始條款存檔：<a href="https://github.com/jjim4963tw/privacy-policy/blob/main/Chinese.md" target="_blank" rel="noopener">github.com/jjim4963tw/privacy-policy/blob/main/Chinese.md</a></span>
+        <span class="lang-en">📄 Original Privacy Policy Repository on GitHub: <a href="https://github.com/jjim4963tw/privacy-policy/blob/main/Chinese.md" target="_blank" rel="noopener">github.com/jjim4963tw/privacy-policy/blob/main/Chinese.md</a></span>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html"><span class="lang-zh">支援首頁</span><span class="lang-en">Support</span></a>
+      <a href="privacy.html"><span class="lang-zh">隱私權條款</span><span class="lang-en">Privacy Policy</span></a>
+    </div>
+    <p>© 2026 Jmni 集米 · Everyday Tools, One Ecosystem.</p>
+  </footer>
+
+  <script>
+    (function() {
+      const root = document.documentElement;
+      const body = document.body;
+
+      // Theme init
+      const savedTheme = localStorage.getItem('jmni-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+      root.setAttribute('data-theme', initialTheme);
+
+      // Language init
+      const savedLang = localStorage.getItem('jmni-lang');
+      const browserLang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      const initialLang = savedLang || browserLang;
+      body.setAttribute('data-lang', initialLang);
+
+      function updateButtons() {
+        const themeBtn = document.getElementById('themeToggle');
+        const langBtn = document.getElementById('langToggle');
+        if (themeBtn) {
+          themeBtn.textContent = root.getAttribute('data-theme') === 'dark' ? '☀️ Light' : '🌙 Dark';
+        }
+        if (langBtn) {
+          langBtn.textContent = body.getAttribute('data-lang') === 'zh' ? 'EN' : '繁中';
+        }
+      }
+
+      document.getElementById('themeToggle')?.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('jmni-theme', next);
+        updateButtons();
+      });
+
+      document.getElementById('langToggle')?.addEventListener('click', () => {
+        const next = body.getAttribute('data-lang') === 'zh' ? 'en' : 'zh';
+        body.setAttribute('data-lang', next);
+        localStorage.setItem('jmni-lang', next);
+        updateButtons();
+      });
+
+      updateButtons();
+    })();
+  </script>
+
+</body>
+</html>
